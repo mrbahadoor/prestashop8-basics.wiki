@@ -1,0 +1,1 @@
+[https://devdocs.prestashop-project.org/8/modules/sample-modules/](https://devdocs.prestashop-project.org/8/modules/sample-modules/)
