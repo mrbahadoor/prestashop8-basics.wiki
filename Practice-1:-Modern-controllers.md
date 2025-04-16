@@ -1,0 +1,1 @@
+Modern controllers routes need to be added both as `annotation` and in the `config/routes.yml' file
