@@ -18,3 +18,81 @@ As from `1.7.7`. The `tabs[]` property can be used in the module's constructor:
             ],
         ];
 ```
+
+### Which parent to choose
+
+
+    AdminDashboard
+    SELL
+        AdminParentOrders
+            AdminOrders
+            AdminInvoices
+            AdminSlip
+            AdminDeliverySlip
+            AdminCarts
+        AdminCatalog
+            AdminProducts
+            AdminCategories
+            AdminTracking
+            AdminParentAttributesGroups
+            AdminParentManufacturers
+            AdminAttachments
+            AdminParentCartRules
+        AdminParentCustomer
+            AdminCustomers
+            AdminAddresses
+            AdminOutstanding
+        AdminParentCustomerThreads
+            AdminCustomerThreads
+            AdminOrderMessage
+            AdminReturn
+        AdminStats
+        AdminStock
+            AdminWarehouses
+            AdminParentStockManagement
+            AdminSupplyOrders
+            AdminStockConfiguration
+    IMPROVE
+        AdminParentModulesSf
+            AdminModulesSf
+            AdminModules
+            AdminAddonsCatalog
+        AdminParentThemes
+            AdminThemes
+            AdminThemesCatalog
+            AdminCmsContent
+            AdminModulesPositions
+            AdminImages
+        AdminParentShipping
+            AdminCarriers
+            AdminShipping
+        AdminParentPayment
+            AdminPayment
+            AdminPaymentPreferences
+        AdminInternational
+            AdminParentLocalization
+            AdminParentCountries
+            AdminParentTaxes
+            AdminTranslations
+    CONFIGURE
+        ShopParameters
+            AdminParentPreferences
+            AdminParentOrderPreferences
+            AdminPPreferences
+            AdminParentCustomerPreferences
+            AdminParentStores
+            AdminParentMeta
+            AdminParentSearchConf
+        AdminAdvancedParameters
+            AdminInformation
+            AdminPerformance
+            AdminAdminPreferences
+            AdminEmails
+            AdminImport
+            AdminParentEmployees
+            AdminParentRequestSql
+            AdminLogs
+            AdminWebservice
+            AdminShopGroup
+            AdminShopUrl
+    DEFAULT
