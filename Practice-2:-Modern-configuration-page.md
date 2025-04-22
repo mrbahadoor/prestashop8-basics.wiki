@@ -25,7 +25,7 @@ class DemoConfigurationFormType extends TranslatorAwareType
 
 ```
 
-1b. Register newly created FormType
+### 1b. Register newly created FormType
 ```
 services:
   _defaults:
